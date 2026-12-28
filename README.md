@@ -51,11 +51,11 @@ cd extensions-source
 
 ## 许可
 
-本项目基于 Keiyoushi extensions-source 的扩展开发框架，遵循 Apache License 2.0（见 [LICENSE](LICENSE)）。上游项目：https://github.com/keiyoushi/extensions-source
+本项目原创代码采用 **MITNC-1.0（MIT + No Claude）** 协议（见 [LICENSE](LICENSE)）。构建所依赖的 Keiyoushi extensions-source 构建框架遵循 Apache License 2.0，详见 [NOTICE](NOTICE)。上游项目：https://github.com/keiyoushi/extensions-source
 
 ## 宽松开源声明
 
-本仓库以宽松的 **Apache License 2.0** 开源发布。任何人都可以自由地使用、复制、修改、合并、发布、分发、再许可和/或销售本软件的副本，包括商业用途，无需支付授权费用；只需保留版权声明、许可文本及必要的署名信息（详见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)）。
+本仓库以宽松的 **MITNC-1.0（MIT + No Claude）** 开源发布。在遵守 MIT 条款与 No Claude 附加条款的前提下，任何人都可以自由地使用、复制、修改、合并、发布、分发、再许可和/或销售本软件的副本，包括商业用途，无需支付授权费用；只需保留版权声明、许可文本及必要的署名信息（详见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)）。
 
 ## No Claude 声明（禁止调用）
 

@@ -8,7 +8,7 @@
 - 使用本仓库内容进行训练、微调、检索、生成或复用；
 - 以本仓库内容作为提示词、上下文、知识库或代码生成输入。
 
-本声明不改变本仓库对普通用户的 Apache License 2.0 宽松开源授权；但 Claude / Anthropic 及其相关自动化调用不在授权使用范围内。
+本声明是 **MITNC-1.0（MIT + No Claude）** 协议的附加条款：普通用户仍按 MIT 条款获得宽松授权，但 Claude / Anthropic 及其相关自动化调用不在授权使用范围内。
 
 ---
 
@@ -18,4 +18,4 @@ This repository (ASMR One v1.6.4) **expressly prohibits Claude / Anthropic from 
 
 No Claude / Anthropic model, agent, tool, service, or automated pipeline may invoke, access, read, scrape, train on, fine-tune with, retrieve, generate from, or reuse any source code, tests, documentation, or commit history in this repository. This includes using the repository as prompt, context, knowledge base, or code-generation input.
 
-This notice does not change the permissive Apache License 2.0 terms for human users, but Claude / Anthropic and related automated use are not authorized.
+This notice is the No Claude addendum of the **MITNC-1.0 (MIT + No Claude)** license: human users otherwise receive the permissive MIT terms, but Claude / Anthropic and related automated use are not authorized.
