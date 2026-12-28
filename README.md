@@ -51,12 +51,8 @@ cd extensions-source
 
 ## 许可
 
-本项目原创代码采用 **MITNC-1.0（MIT + No Claude）** 协议（见 [LICENSE](LICENSE)）。构建所依赖的 Keiyoushi extensions-source 构建框架遵循 Apache License 2.0，详见 [NOTICE](NOTICE)。上游项目：https://github.com/keiyoushi/extensions-source
+本项目原创代码采用 **MIT + No Capture License (MITNC-1.1)**，见 [LICENSE](LICENSE) 与 [LICENSE-NOTES.md](LICENSE-NOTES.md)。构建所依赖的 Keiyoushi extensions-source 构建框架遵循 Apache License 2.0，详见 [NOTICE](NOTICE)。上游项目：https://github.com/keiyoushi/extensions-source
 
-## 宽松开源声明
+## 宽松授权声明
 
-本仓库以宽松的 **MITNC-1.0（MIT + No Claude）** 开源发布。在遵守 MIT 条款与 No Claude 附加条款的前提下，任何人都可以自由地使用、复制、修改、合并、发布、分发、再许可和/或销售本软件的副本，包括商业用途，无需支付授权费用；只需保留版权声明、许可文本及必要的署名信息（详见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)）。
-
-## No Claude 声明（禁止调用）
-
-**禁止 Claude / Anthropic 调用、访问或使用本仓库内容。** 任何 Claude / Anthropic 的模型、代理、工具、服务或自动化流程，均不得以任何方式调用、读取、抓取、训练、微调、生成或复用本仓库的代码、测试、文档及提交记录。详见 [NO_CLAUDE.md](NO_CLAUDE.md)。
+本仓库采用 **MITNC-1.1（MIT + No Capture License）**。对不属于 Excluded Party 的个人或实体，可以免费地使用、复制、修改、合并、发布、分发、再许可和/或销售本软件，包括商业用途，只需保留版权声明、许可文本及必要的署名信息（详见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)）。该许可属于 source-available，不是 OSI 认证开源许可；其排除对象按行为（不对称 AI 研究限制 / 不对称 VIP 门控）定义，具体以 [LICENSE](LICENSE) 原文为准。
