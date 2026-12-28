@@ -4,3 +4,7 @@ Copyright (c) ASMR One contributors
 This module is developed for the Keiyoushi extensions-source build system.
 Upstream project: https://github.com/keiyoushi/extensions-source
 Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+No Claude / Anthropic use: see NO_CLAUDE.md. Claude / Anthropic agents and
+services are prohibited from accessing, reading, training on, or reusing this
+repository's contents.
